@@ -1,0 +1,1 @@
+export const MESSAGE_DRAFT_KEY = "message-draft";

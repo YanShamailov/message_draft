@@ -1,0 +1,16 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f3f6fa;
+  color: #1c2940;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+textarea,
+button {
+  font: inherit;
+}
